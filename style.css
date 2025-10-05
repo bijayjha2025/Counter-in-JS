@@ -1,0 +1,30 @@
+
+#display{
+    display: block;
+    text-align: center;
+    font-size: 10em;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+#displayContainers{
+    text-align: center;
+}
+
+.buttons{
+    padding: 10px 40px;
+    border-radius: 10px;
+    cursor: pointer;
+    background-color: rgb(85, 153, 249);
+    font-family: sans-serif;
+    font-weight: bold;
+    text-align: center;
+    color: white;
+}
+
+.buttons:hover{
+    background-color: rgb(17, 17, 194);
+}
+
+.buttons:active{
+    background-color: rgb(14, 184, 222);
+}
